@@ -1,11 +1,11 @@
 :root{--bib:#F7F7F2;--ink:#14161A;--orange:#FF4D1F;--green:#1FBF75;--blue:#2F6BFF;--line:#DADBD3;--muted:#62656B}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{font:400 17px/28px Barlow,system-ui,sans-serif;background:var(--bib);color:var(--ink);-webkit-font-smoothing:antialiased}
+body{font:400 17px/28px var(--font-body),system-ui,sans-serif;background:var(--bib);color:var(--ink);-webkit-font-smoothing:antialiased}
 a{color:var(--blue)}
 .wrap{max-width:1240px;margin:0 auto;padding:0 24px}
-.disp{font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;line-height:.92;letter-spacing:-.01em}
-.num{font-family:"Barlow Semi Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.disp{font-family:var(--font-cond),sans-serif;font-weight:700;text-transform:uppercase;line-height:.92;letter-spacing:-.01em}
+.num{font-family:var(--font-semi),sans-serif;font-variant-numeric:tabular-nums}
 header{border-bottom:2px solid var(--ink)}
 header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
 .logo{font-size:30px;text-decoration:none;color:var(--ink)}.logo b{color:var(--orange)}
@@ -14,7 +14,7 @@ header nav a{margin-left:24px;color:var(--ink);font-weight:500;text-decoration:n
 .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
 h1{font-size:clamp(56px,9vw,120px)}h1 span{color:var(--orange)}
 .sub{font-size:21px;line-height:32px;margin:28px 0;max-width:30ch}
-.soon{display:inline-block;border:2px solid var(--ink);border-radius:6px;padding:12px 22px;font:600 20px "Barlow Condensed";text-transform:uppercase;letter-spacing:.04em;background:var(--orange)}
+.soon{display:inline-block;border:2px solid var(--ink);border-radius:6px;padding:12px 22px;font:600 20px var(--font-cond);text-transform:uppercase;letter-spacing:.04em;background:var(--orange)}
 .small{color:var(--muted);font-size:15px;margin-top:12px}
 .phone{justify-self:center;width:300px;background:var(--ink);border-radius:36px;padding:12px;transform:rotate(2deg);box-shadow:10px 10px 0 var(--orange)}
 .screen{background:#1d2026;border-radius:26px;overflow:hidden;color:#fff;padding:16px}
@@ -30,7 +30,7 @@ h1{font-size:clamp(56px,9vw,120px)}h1 span{color:var(--orange)}
 .strip{border-block:2px solid var(--ink);background:var(--orange);overflow:hidden;white-space:nowrap}
 .strip .track{display:inline-flex;animation:marq 30s linear infinite}
 .strip:hover .track{animation-play-state:paused}
-.strip span{font:600 32px/1 "Barlow Condensed";text-transform:uppercase;padding:18px 28px;border-right:2px solid var(--ink)}
+.strip span{font:600 32px/1 var(--font-cond);text-transform:uppercase;padding:18px 28px;border-right:2px solid var(--ink)}
 @keyframes marq{to{transform:translateX(-50%)}}
 .bibs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:56px 0}
 .bib{border:2px solid var(--ink);border-radius:6px;background:#fff;padding:18px 20px}
@@ -40,7 +40,7 @@ section{padding:88px 0}
 h2{font-size:clamp(40px,6vw,72px);margin-bottom:36px}
 table{width:100%;border-collapse:collapse;border:2px solid var(--ink);border-radius:6px;background:#fff}
 th,td{text-align:left;padding:16px 20px;border-bottom:1px solid var(--line)}
-th{font:600 22px "Barlow Condensed";text-transform:uppercase;background:var(--ink);color:var(--bib)}
+th{font:600 22px var(--font-cond);text-transform:uppercase;background:var(--ink);color:var(--bib)}
 td+td,th+th{width:30%}
 .yes{color:var(--green);font-weight:700}.later{color:var(--muted)}
 .dark{background:var(--ink);color:var(--bib)}
