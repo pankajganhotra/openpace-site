@@ -1,16 +1,17 @@
 import Effects from "./effects";
+import Signup from "./signup";
 
 export default function Home() {
   return (
     <>
 
-<header><div className="wrap"><a className="logo disp" href="/">Open<b>Pace</b></a><nav><a href="#free">Free features</a><a href="#routes">Routes</a><a href="#privacy">Privacy</a></nav></div></header>
+<header><div className="wrap"><a className="logo disp" href="/">Open<b>Pace</b></a><nav><a href="#free">Free features</a><a href="#routes">Routes</a><a href="#privacy">Privacy</a><a href="#join">Join the test</a></nav></div></header>
 <main>
 <div className="hero"><div className="wrap">
 <div><h1 className="disp">Every feature.<br /><span>Zero subscription.</span></h1>
 <p className="sub">Track, analyse and share your runs and rides. Free.</p>
-<span className="soon">Coming soon to Google Play</span>
-<p className="small">Not yet listed on Google Play.</p></div>
+<a className="soon" href="#join">Join the Android test</a>
+<p className="small">Not yet listed on Google Play. Testers get it first.</p></div>
 <div className="phone"><span className="tag disp num">No. 001</span><div className="screen">
 <svg viewBox="0 0 260 200" aria-label="Sample route map"><path d="M0 150 L260 120 M0 60 L260 90 M70 0 L90 200 M180 0 L160 200" stroke="#33373f" strokeWidth="8" fill="none"/>
 <path className="route" pathLength="1" d="M30 160 C50 110 70 130 90 90 S140 40 170 80 S210 130 230 50"/></svg>
@@ -36,7 +37,7 @@ export default function Home() {
 <div><h2 className="disp">Your route, <span className="pr">your line</span></h2><p>Plan and follow routes, then look back at every kilometre of the run or ride you tracked.</p></div>
 <svg viewBox="0 0 600 340" aria-label="Sample GPS line"><path className="route" pathLength="1" style={{"stroke": "#2F6BFF"}} d="M40 280 C100 200 140 260 200 170 S300 60 380 150 S500 250 560 60"/></svg></div></section>
 <section id="privacy"><div className="wrap"><div className="callout"><h2 className="disp">Privacy zones</h2><p>Hide where you start and finish, so home stays home.</p></div></div></section>
-<section className="cta"><div className="wrap"><h2 className="disp">Run free.<br />Ride free.</h2><span className="soon" style={{"background": "var(--bib)"}}>Coming soon to Google Play</span></div></section>
+<section className="cta" id="join"><div className="wrap"><h2 className="disp">Run free.<br />Ride free.</h2><p className="cta-sub">Join the Android test. We email you the Google Play invite when testing opens.</p><Signup source="cta" button="Join the test" done="You're in. Watch your inbox for the Google Play test invite." hint="Use the Google account on your Android phone. Invite and launch news only." btnClass="soon" /></div></section>
 </main>
 <footer><div className="wrap"><a href="/privacy-policy">Privacy</a><a href="/terms">Terms</a>&copy; OpenPace</div></footer>
 
